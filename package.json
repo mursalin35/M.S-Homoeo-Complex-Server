@@ -1,18 +1,23 @@
 {
   "name": "ms-homoeo-complex-server",
   "version": "1.0.0",
+  "description": "Backend server for M.S Homoeo Complex",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["express", "nodejs", "backend", "ms-homoeo"],
+  "author": "Your Name",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
   }
 }
